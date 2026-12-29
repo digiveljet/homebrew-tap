@@ -1,6 +1,6 @@
 cask "puhe" do
-  version "2026.12.6"
-  sha256 "05fb0e6b02f0882e4bd0f5e176af28b1875f574b772d053e6240177f9ec04f3c"
+  version "2026.12.7"
+  sha256 "ce74e2899b442e0a88dd03320526b42b75038e5dadd2512745b212003bb36cac"
 
   url "https://github.com/digiveljet/Puhe/releases/download/v#{version}/Puhe-#{version}.dmg"
   name "Puhe"
